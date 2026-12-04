@@ -21,10 +21,10 @@ export interface PrinterSection {
 export const PRINTER_SECTIONS: PrinterSection[] = [
   {
     id: 'bambu',
-    printer: 'Bambu Lab',
-    model: 'P2S',
+    printer: 'Filament Printing',
+    model: '',
     status: 'active',
-    tagline: 'FDM multi-material printer — current workhorse for structural models and educational kits.',
+    tagline: 'FDM multi-material printing on our Bambu Lab P2S and Snapmaker U1 — current workhorses for structural models and educational kits.',
     printerImageUrl: 'assets/3dprinting/bambulab.jpg',
     models: [
       // ── Caspar-Klug Quasi-Symmetry Kit ────────────────────────────
@@ -79,6 +79,28 @@ export const PRINTER_SECTIONS: PrinterSection[] = [
         imageUrl: 'assets/3dprinting/puzzle_hiv_capsid.jpg',
         credit: 'Quentin Tallon',
         group: 'Tomograms & Structures',
+      },
+      {
+        id: 'hiv-capsid-cores',
+        name: 'HIV Capsid Cores',
+        description: 'A printed relief of a field of HIV capsid cores. Cone-shaped cores in blue and orange stand out from the white-on-black tomogram density.',
+        imageUrl: 'assets/3dprinting/hiv_capsid_cores.jpg',
+        group: 'Tomograms & Structures',
+      },
+      // ── Viruses & Glycoproteins ────────────────────────────────────
+      {
+        id: 'andv-virus',
+        name: 'Andes Virus (ANDV)',
+        description: 'Multi-color model of the Andes hantavirus particle, printed as two halves: one closed to show the glycoprotein lattice on the surface, one open to show the interior.',
+        imageUrl: 'assets/3dprinting/andv_virus.jpg',
+        group: 'Viruses & Glycoproteins',
+      },
+      {
+        id: 'glycoproteins',
+        name: 'Viral Glycoproteins — HIV & Influenza',
+        description: 'Large-scale prints of viral surface glycoproteins from HIV and influenza.',
+        imageUrl: 'assets/3dprinting/glycoproteins.jpg',
+        group: 'Viruses & Glycoproteins',
       },
       // ── Lithophanes ────────────────────────────────────────────────
       {

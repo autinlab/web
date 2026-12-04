@@ -382,7 +382,7 @@ export const PLAYGROUND_ITEMS: PlaygroundItem[] = [
     url: '#',
     imageUrl: 'assets/3dprinting/bambulab.jpg',
     loop: { mp4: 'assets/playground/3dprinting/loop.mp4' },
-    tech: 'Bambu P2S',
+    tech: 'Filament printing',
     features: ['Caspar-Klug kit', 'Tomograms', 'Capsid structures', 'Lithophanes', 'Full-color classics'],
     customModal: 'printing-gallery',
   }
