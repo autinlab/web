@@ -267,6 +267,17 @@ export const PLAYGROUND_STATS_URL = 'https://mesoscope.scripps.edu/umami-stats/v
 
 export const PLAYGROUND_ITEMS: PlaygroundItem[] = [
   {
+    id: 'illustrate-web',
+    name: 'Illustrate Web',
+    description: "David Goodsell's Illustrate, rebuilt for the browser with WebGPU. Open any PDB entry or file, pick a style or write Illustrate's own rules, and rotate the molecule while it renders live; the Illustrate gallery examples load in one click.",
+    url: 'https://mesoscope.scripps.edu/IllustrateWeb/',
+    embedUrl: 'https://mesoscope.scripps.edu/IllustrateWeb/',
+    imageUrl: 'assets/illustrate-web.jpg',
+    loop: { mp4: 'assets/playground/illustrate-web/loop.mp4' },
+    tech: 'WebGPU',
+    features: ['Live Illustrate rendering', 'Illustrate gallery', 'PDB fetch', 'PNG export'],
+  },
+  {
     id: 'cellpaint2d',
     name: 'cellPAINT 2D (Dev)',
     description: 'Browser build of the cellPAINT 2D painting tool, running directly in the page. Paint with proteins, lipids, and DNA to compose molecular landscapes.',

@@ -52,7 +52,7 @@ const PlaygroundModal: React.FC<{ item: PlaygroundItem; onClose: () => void }> =
               src={item.embedUrl}
               title={item.name}
               className="absolute inset-0 w-full h-full border-0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; camera; microphone; xr-spatial-tracking"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; camera; microphone; xr-spatial-tracking; webgpu"
               allowFullScreen
             />
           ) : (
