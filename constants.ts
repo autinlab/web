@@ -192,7 +192,70 @@ export const TEAM_MEMBERS: TeamMember[] = [
   }
 ];
 
+export const GOODSELL_SPECIAL_ISSUE = {
+  title: 'Seeing the Invisible: A Special Issue Honoring David S. Goodsell',
+  url: 'https://onlinelibrary.wiley.com/doi/toc/10.1002/(ISSN)1469-896X.honoring-david-goodsell',
+  photo: 'assets/goodsell-special-issue.jpg',
+  photoAlt: 'David Goodsell behind a window decorated with his molecular illustration',
+  cover: 'assets/protein-science-goodsell-cover.jpg',
+  coverAlt: 'Protein Science special issue cover by Beata, a hand painting a Goodsell-style cell',
+  paragraphs: [
+    'Our special issue of Protein Science, Seeing the Invisible: A Special Issue Honoring David S. Goodsell, is out! A celebration of four decades of science, art, and the extraordinary influence David has had on how we see and understand the molecular world.',
+    'A heartfelt thank you to my fellow guest editors Stefano Forli, Art Olson, and Nir Ben-Tal, the Protein Science team, all our contributors, and Beata for her beautiful work on the cover! Thank you, David, for inspiring so many of us!',
+    "To celebrate, I've also released Illustrate WebGPU, bringing David's iconic molecular illustration software directly to your browser."
+  ],
+  illustrateWebUrl: 'https://mesoscope.scripps.edu/IllustrateWeb/'
+};
+
 export const PUBLICATIONS: Publication[] = [
+  {
+    id: 'virus-lesson-2026',
+    title: 'The virus lesson: Teaching viral structure and quasi-symmetry in mixed reality',
+    authors: ['Gardner, Adam', 'Cannac, Fabien', 'Tallon, Quentin', 'Olson, Arthur', 'Autin, Ludovic'],
+    journal: 'Protein Science',
+    volume: '35',
+    issue: '5',
+    pages: 'e70570',
+    year: 2026,
+    publisher: 'John Wiley & Sons, Inc. Hoboken, USA',
+    link: 'https://doi.org/10.1002/pro.70570'
+  },
+  {
+    id: 'molviewstories-2026',
+    title: 'MolViewStories: Interactive molecular storytelling',
+    authors: ['Slanináková, Terézia', 'Charlop-Powers, Zachary', 'Doshchenko, Viktoriia', 'Rose, Alexander S', 'Midlik, Adam', 'Sekuła, Anna', 'Fonseca, Neli', 'Morris, Kyle L', 'Burley, Stephen K', 'Velankar, Sameer', 'Fleming, Jennifer', 'Vallat, Brinda', 'Autin, Ludovic', 'Sehnal, David'],
+    journal: 'Protein Science',
+    volume: '35',
+    issue: '4',
+    pages: 'e70540',
+    year: 2026,
+    publisher: 'John Wiley & Sons, Inc. Hoboken, USA',
+    link: 'https://doi.org/10.1002/pro.70540'
+  },
+  {
+    id: 'molstar-2026',
+    title: 'Mol* web molecular graphics engine',
+    authors: ['Rose, Alexander S', 'Tomasello, Gianluca', 'Kovács, Áron Samuel', 'Autin, Ludovic', 'Sehnal, David'],
+    journal: 'Protein Science',
+    volume: '35',
+    issue: '4',
+    pages: 'e70514',
+    year: 2026,
+    publisher: 'John Wiley & Sons, Inc. Hoboken, USA',
+    link: 'https://doi.org/10.1002/pro.70514'
+  },
+  {
+    id: 'ryr-cardiac-2024',
+    title: 'Electrophysical cardiac remodeling at the molecular level: Insights into ryanodine receptor activation and calcium-induced calcium release from a stochastic explicit-particle model',
+    authors: ['Hirakis, Sophia P', 'Bartol, Thomas M', 'Autin, Ludovic', 'Amaro, Rommie E', 'Sejnowski, Terrence J'],
+    journal: 'Biophysical Journal',
+    volume: '123',
+    issue: '21',
+    pages: '3812-3831',
+    year: 2024,
+    publisher: 'Cell Press',
+    link: 'https://doi.org/10.1016/j.bpj.2024.09.029'
+  },
   {
     id: 'mesoscale-explorer-2024',
     title: 'Mesoscale explorer: Visual exploration of large‐scale molecular models',
@@ -204,6 +267,29 @@ export const PUBLICATIONS: Publication[] = [
     year: 2024,
     publisher: 'John Wiley & Sons, Inc. Hoboken, USA',
     link: 'https://doi.org/10.1002/pro.5177'
+  },
+  {
+    id: 'cellvis2-2024',
+    title: 'CellVis2: a conference on visualizing the molecular cell',
+    authors: ['Autin, Ludovic', 'Goodsell, David S', 'Viola, Ivan', 'Olson, Arthur'],
+    journal: 'Trends in Biochemical Sciences',
+    volume: '49',
+    issue: '7',
+    pages: '559-563',
+    year: 2024,
+    publisher: 'Elsevier',
+    link: 'https://doi.org/10.1016/j.tibs.2024.03.013'
+  },
+  {
+    id: 'syn3a-nucleoids-2024',
+    title: 'Integrative modeling of JCVI-Syn3A nucleoids with a modular approach',
+    authors: ['Goodsell, David S', 'Autin, Ludovic'],
+    journal: 'Current Research in Structural Biology',
+    volume: '7',
+    pages: '100121',
+    year: 2024,
+    publisher: 'Elsevier',
+    link: 'https://doi.org/10.1016/j.crstbi.2023.100121'
   },
   {
     id: 'organelle-2022',
