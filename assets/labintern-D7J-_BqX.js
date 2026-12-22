@@ -1,0 +1,1 @@
+import{c as e,j as o,a as n}from"./index-DZ3x0dek.js";import{I as r}from"./InternPlannerModal-CJ-8f5u2.js";const t=document.getElementById("root");if(!t)throw new Error("Could not find root element to mount LabIntern");const s=e.createRoot(t);s.render(o.jsx(n.StrictMode,{children:o.jsx(r,{isOpen:!0,onClose:()=>{window.location.href="./"}})}));
